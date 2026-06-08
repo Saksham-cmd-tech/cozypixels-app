@@ -9,15 +9,13 @@
 </p>
 
 <p align="center">
+  <a href="https://cozypixelshub.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Site-cozypixelshub.vercel.app-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
+  </a>
   <a href="https://github.com/Saksham-cmd-tech/cozypixels-app">
     <img src="https://img.shields.io/badge/Developer-Saksham-d48c70?style=for-the-badge&logo=github&logoColor=white" alt="Developer Saksham">
   </a>
-  <a href="https://github.com/SleepyCatHey">
-    <img src="https://img.shields.io/badge/Creator-SleepyCatHey-cba6f7?style=for-the-badge&logo=github&logoColor=white" alt="Creator SleepyCatHey">
-  </a>
-  <a href="https://youtube.com/@SleepyCatHey">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Subscribe">
-  </a>
+  <img src="https://img.shields.io/badge/Open_Source-%E2%9D%A4-brightgreen?style=for-the-badge" alt="Open Source">
 </p>
 
 <p align="center">
@@ -37,6 +35,12 @@
   <img src="https://img.shields.io/badge/Lucide_React-FF5E5B?style=flat-square&logo=lucide&logoColor=white" alt="Lucide Icons">
   <img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="MIT License">
 </p>
+
+---
+
+## 🌐 Live URL
+
+Try out the live web portal here: **[cozypixelshub.vercel.app](https://cozypixelshub.vercel.app/)**
 
 ---
 
@@ -106,6 +110,20 @@ To run the project locally on your machine:
    ```bash
    npm run build
    ```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! If you'd like to improve CozyPixels, please feel free to:
+
+1. **Fork the repository**
+2. **Create a feature branch** (`git checkout -b feature/amazing-feature`)
+3. **Commit your changes** (`git commit -m 'Add some amazing feature'`)
+4. **Push to the branch** (`git push origin feature/amazing-feature`)
+5. **Open a Pull Request**
+
+Please make sure to keep code formatting clean and follow the MIT License guidelines.
 
 ---
 
